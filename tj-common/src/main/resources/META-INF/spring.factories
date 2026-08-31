@@ -1,0 +1,9 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+ com.zhixue.common.autoconfigure.mq.MqConfig,\
+ com.zhixue.common.autoconfigure.mvc.JsonConfig,\
+ com.zhixue.common.autoconfigure.mvc.MvcConfig,\
+ com.zhixue.common.autoconfigure.mvc.ParamCheckerConfig,\
+ com.zhixue.common.autoconfigure.mybatis.MybatisConfig,\
+ com.zhixue.common.autoconfigure.redisson.RedissonConfig,\
+ com.zhixue.common.autoconfigure.swagger.Knife4jConfiguration, \
+ com.zhixue.common.autoconfigure.xxljob.XxlJobConfig

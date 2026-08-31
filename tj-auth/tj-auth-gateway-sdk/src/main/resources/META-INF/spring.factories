@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.zhixue.authsdk.gateway.config.AuthAutoConfiguration

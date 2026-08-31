@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.zhixue.authsdk.resource.config.ResourceInterceptorConfiguration, \
+  com.zhixue.authsdk.resource.config.FeignRelayUserAutoConfiguration
